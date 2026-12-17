@@ -26,3 +26,10 @@ Opened in VS Code as: realworld-main
 
 ## Code0 Usage
 Used CodeZero Chat to understand the RealWorld repository, explain API, locate CSS theme, list folders, and explain specs/api and specs/e2e.
+
+## Retesting & Regression
+
+- BUG-01 was retested in repository status area, issue still reproduced.
+- BUG-02 was retested in CodeZero panel, icons still have no labels.
+- Related chat and project explanation scenarios were re-run for regression.
+- No new defects were found during regression testing.
